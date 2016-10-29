@@ -1,0 +1,1 @@
+Esempio di inserimento: Data, Nome di chi ha effettuati l'intervento o Gruppo per indicare un intervento collettivo nel titolo e la descrizione dell'intervento. 03/11/2016 Valentino (nel titolo) Ho modificato la home page del sito aggiungendo il testo stabilito due giorni fa in gruppo (nel corpo).
